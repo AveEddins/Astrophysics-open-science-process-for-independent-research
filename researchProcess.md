@@ -1,6 +1,6 @@
 
 
-* Plan for future work sessions: reorganize bullet point list of notes below, look into Project associated with this repo and learn to use and convert this list to the Kanban board there (just look into GitHub's capabilities in general on free tier), determine what tools for each stage want to use and is appropriate for working in astrophysics specifically, make guides for using tools expect to use (e.g. Codespaces/VS Code/GitHub/git), make templates for things like OSDMP and other things may repeat from project to project to make sure all questions have to answer about how the project will be executed are answered, compare own developed process custom to self and astrophysics and lack of institution, funding grant/agency, etc back against Open Science course and its sources and additional resources cited in the NASA Open Science course (e.g. Opensciency), determine what open science steps could be practiced on this project itself (e.g. applying license?), figure out how below changes for work did previously which was subject to potential institutional, grant, funding institute, collaborator restrictions.
+* Plan for future work sessions: reorganize bullet point list of notes below, look into Project associated with this repo and learn to use and convert this list to the Kanban board there (just look into GitHub's capabilities in general on free tier), determine what tools for each stage want to use and is appropriate for working in astrophysics specifically (Codespaces evalution for code in progress), make guides for using tools expect to use (e.g. Codespaces/VS Code/GitHub/git), make templates for things like OSDMP and other things may repeat from project to project to make sure all questions have to answer about how the project will be executed are answered, compare own developed process custom to self and astrophysics and lack of institution, funding grant/agency, etc back against Open Science course and its sources and additional resources cited in the NASA Open Science course (e.g. Opensciency), determine what open science steps could be practiced on this project itself (e.g. applying license?), figure out how below changes for work did previously which was subject to potential institutional, grant, funding institute, collaborator restrictions.
 
 Google Gemini was used to gather related information, specifically the following: feasibility of use of cloud IDEs like GitHub Codespaces and Google Colab for astrophysics coding, places to publish astrophysics work for free besides RNAAS and arXiv
 
@@ -222,7 +222,7 @@ The following list is written for independent research, so parties such as emplo
 
 * There are non-peer-reviewed publications like Research Notes of the AAS ("a non-peer reviewed, indexed and secure record of works in progress, comments and clarifications, null results, or timely reports of observations in astronomy and astrophysics." - from iop.org). This is an alternative option for sharing open results, and it does not charge authors to publish. First authors are limited to twenty notes per twelve months. It is open access.
 
-* Other options for free publishing to look into: The Open Journal of Astrophysics, 
+* Other options for free publishing to look into: The Open Journal of Astrophysics
 
 * Directory of Open Access Journals is searchable index of all open-access journals and articles
 
